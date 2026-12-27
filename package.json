@@ -1,0 +1,38 @@
+{
+  "name": "cleanmetadata-mcp",
+  "version": "1.0.0",
+  "description": "100% local, zero-upload MCP server & CLI to inspect and losslessly strip C2PA Content Credentials, IPTC DigitalSourceType AI labels, EXIF/GPS, and PNG prompts in Claude Desktop, Cursor, VS Code, and Claude Code.",
+  "type": "module",
+  "main": "mcp-server.mjs",
+  "bin": {
+    "cleanmetadata-mcp": "./mcp-server.mjs",
+    "cleanmetadata-inspect": "./inspect-c2pa.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "c2pa",
+    "iptc",
+    "ai-metadata",
+    "exif-remover",
+    "ai-label-remover",
+    "privacy",
+    "zero-upload",
+    "claude-desktop",
+    "cursor"
+  ],
+  "homepage": "https://cleanmetadata.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/testxu-2016/ai-metadata-standards-2026.git"
+  },
+  "bugs": {
+    "url": "https://github.com/testxu-2016/ai-metadata-standards-2026/issues"
+  },
+  "author": "CleanMetadata.org <contact@cleanmetadata.org>",
+  "license": "MIT"
+}
